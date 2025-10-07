@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - John Paul M. Gidoc</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background-color: #121212;
+      color: #e0e0e0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+   
+    .top-nav {
+      background: #1f1f1f;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      font-weight: 500;
+      color: #e0e0e0;
+      border-bottom: 3px solid transparent;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+    .nav-menu a:hover { background: #2a2a2a; color: #1e90ff; border-bottom-color: #1e90ff; }
+    .nav-menu a.active { color: #1e90ff; border-bottom-color: #1e90ff; }
+
+ 
+    .main-content {
+      flex: 1;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      color: #ffffff;
+    }
+
+    .project-card {
+      background: #1f2a44;
+      padding: 30px;
+      border-radius: 10px;
+      border-left: 4px solid #1e90ff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      margin-bottom: 25px;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.7);
+      background: #283654;
+    }
+    .project-card h3 { margin-bottom: 15px; color: #ffffff; font-size: 1.6em; }
+    .project-card p { color: #cccccc; margin-bottom: 10px; }
+
+    .tech-tag {
+      background: #1e90ff;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85em;
+      margin-right: 8px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+      font-size: 0.9em;
+      background: #1f1f1f;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu { flex-wrap: wrap; }
+      .nav-menu a { font-size: 14px; padding: 12px 15px; }
+    }
+  </style>
+</head>
+<body>
+  
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <div class="main-content">
+    <h1>My Projects</h1>
+
+    <div class="project-card">
+      <h3>Order and Status Tracking Management System</h3>
+      <p><strong>Client:</strong> 3J Glass and Aluminum Supply</p>
+      <p>
+        Developed a centralized order and status tracking system designed to streamline project operations for 3J Glass and Aluminum Supply. 
+        The system enables users to create, monitor, and update orders efficiently while providing real-time visibility into order progress and project status.
+      </p>
+      <p>
+        <strong>Key Features:</strong><br>
+        • Order creation and tracking<br>
+        • Real-time status updates<br>
+        • Automated progress notifications<br>
+        • Role-based access and reporting
+      </p>
+      <p><strong>Technology Used:</strong></p>
+      <span class="tech-tag">OutSystems</span>
+      <span class="tech-tag">Latex Overleaf</span>
+      <span class="tech-tag">Figma</span>
+      <span class="tech-tag">Balsamiq</span>
+    </div>
+  </div>
+
+ 
+  <footer>
+    © 2025 John Paul M. Gidoc. All rights reserved.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - John Paul M. Gidoc</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background-color: #121212;
+      color: #e0e0e0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    
+    .top-nav {
+      background: #1f1f1f;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .nav-menu {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      font-weight: 500;
+      color: #e0e0e0;
+      border-bottom: 3px solid transparent;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-menu a:hover { background: #2a2a2a; color: #1e90ff; border-bottom-color: #1e90ff; }
+    .nav-menu a.active { color: #1e90ff; border-bottom-color: #1e90ff; }
+
+    
+    .profile-section {
+      display: flex;
+      gap: 30px;
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .profile-image img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 3px solid #cbd5e0;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .profile-info {
+      flex: 1;
+      padding: 10px;
+    }
+
+    .profile-info h2 {
+      color: #2B6CB0;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .info-item {
+      margin: 10px 0;
+      font-size: 1.05em;
+    }
+
+    .info-label {
+      font-weight: 600;
+      color: #dadfe6;
+      display: inline-block;
+      width: 120px;
+    }
+
+    .description {
+      margin-top: 20px;
+      color: #e2e3e4;
+      line-height: 1.7;
+    }
+
+  
+    .content-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .content-container h2 {
+      font-size: 1.8em;
+      color: #ffffff;
+      margin-bottom: 20px;
+      border-left: 4px solid #1e90ff;
+      padding-left: 10px;
+    }
+
+    
+    .resume-item {
+      background: #1f2a44;
+      padding: 25px;
+      border-radius: 10px;
+      border-left: 4px solid #1e90ff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      min-height: 220px; 
+    }
+
+    .resume-item ul {
+      list-style: disc inside;
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+   
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+      font-size: 0.9em;
+      background: #1f1f1f;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+ 
+  <section class="profile-section">
+    <div class="profile-image">
+      <img src="553049632_1116064417321540_3799836326769783570_n.jpg" alt="John Paul M. Gidoc">
+    </div>
+    <div class="profile-info">
+      <h2>John Paul M. Gidoc</h2>
+      <div class="info-item"><span class="info-label">Age:</span> 21</div>
+      <div class="info-item"><span class="info-label">Address:</span> Obrero, Bulan, Sorsogon</div>
+      <div class="info-item"><span class="info-label">Email:</span> johnpaulgidoc6@gmail.com</div>
+      <div class="description">
+        <strong>About Me:</strong><br>
+        Passionate about using Information Systems to solve problems, optimize business processes, and enhance user experiences. Eager to learn and experiment with new technologies while building efficient and impactful systems.
+      </div>
+    </div>
+  </section>
+
+  <div class="content-container">
+
+ 
+    <section class="content-section">
+      <h2>Education</h2>
+      <div class="resume-item">
+        <h3>Bachelor of Science in Information Systems</h3>
+        <p><strong>Sorsogon State University - Bulan Campus</strong> | 2022 - Present</p>
+        <p>Studying Information Systems, focusing on system analysis, software development, and leveraging technology to improve business processes and enable digital transformation.</p>
+      </div>
+    </section>
+
+  
+    <section class="content-section">
+      <h2>Skills</h2>
+      <div class="resume-item">
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>HTML / CSS</li>
+          <li>JavaScript</li>
+          <li>OutSystems</li>
+          <li>LaTeX Overleaf</li>
+          <li>Microsoft Word</li>
+          <li>Microsoft PowerPoint</li>
+          <li>Microsoft Excel</li>
+          <li>Microsoft Teams</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+
+
+  <footer>
+    © 2025 John Paul M. Gidoc. All rights reserved.
+  </footer>
+
+</body>
+</html>

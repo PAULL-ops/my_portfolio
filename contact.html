@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - John Paul M. Gidoc</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background-color: #121212;
+      color: #e0e0e0;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .top-nav {
+      background: #1f1f1f;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      font-weight: 500;
+      color: #e0e0e0;
+      border-bottom: 3px solid transparent;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+    .nav-menu a:hover { background: #2a2a2a; color: #1e90ff; border-bottom-color: #1e90ff; }
+    .nav-menu a.active { color: #1e90ff; border-bottom-color: #1e90ff; }
+
+    
+    .main-content {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1, h2 { text-align: center; margin-bottom: 30px; color: #ffffff; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+    .contact-card {
+      background: #1f2a44;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .contact-card:hover { transform: translateY(-5px); background: #283654; }
+
+    .contact-icon { font-size: 2.5em; color: #1e90ff; margin-bottom: 10px; }
+    .contact-link { color: #1e90ff; font-weight: 500; }
+    .contact-link:hover { text-decoration: underline; }
+
+    form {
+      background: #1f2a44;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+    .form-group { margin-bottom: 20px; }
+    label { font-weight: 500; color: #e0e0e0; display: block; margin-bottom: 5px; }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #2a2a2a;
+      border-radius: 6px;
+      background: #121212;
+      color: #e0e0e0;
+      font-size: 16px;
+    }
+    input:focus, textarea:focus { outline: none; border-color: #1e90ff; }
+
+    button {
+      background: #1e90ff;
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover { background: #0056b3; }
+
+    @media (max-width: 768px) {
+      .nav-menu { flex-wrap: wrap; }
+      .nav-menu a { font-size: 14px; padding: 12px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <h1>Get in Touch</h1>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">📧</div>
+        <h3>Email</h3>
+        <p>Feel free to email me for collaborations or inquiries</p>
+        <a href="mailto:johnpaulgidoc6@gmail.com" class="contact-link">johnpaulgidoc6@gmail.com</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">📱</div>
+        <h3>Phone</h3>
+        <p>Available for calls or messages</p>
+        <a href="tel:09275231194" class="contact-link">0927 523 1194</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h3>Location</h3>
+        <p>Obrero, Bulan, Sorsogon</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">💼</div>
+        <h3>LinkedIn</h3>
+        <p>Connect with me professionally</p>
+        <a href="https://linkedin.com/in/johnpaulgidoc" target="_blank" class="contact-link">View Profile</a>
+      </div>
+    </div>
+
+    <form>
+      <h2>Send a Message</h2>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Your message here..." required></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</body>
+</html>
